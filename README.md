@@ -45,4 +45,5 @@
 | **Machine Learning** | ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white) |
 
 ## Contact
-[choiyuri.dev@gmail.com](mailto:choiyuri.dev@gmail.com)
+
+[![Email](https://img.shields.io/badge/choiyuri.dev%40gmail.com-283747?style=for-the-badge&logo=gmail&logoColor=white)](mailto:choiyuri.dev@gmail.com)
