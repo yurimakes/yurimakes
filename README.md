@@ -46,4 +46,4 @@
 
 ## Contact
 
-[![Email](https://img.shields.io/badge/choiyuri.dev%40gmail.com-283747?style=for-the-badge&logo=gmail&logoColor=white)](mailto:choiyuri.dev@gmail.com)
+- 📧 **Email**: choiyuri.dev@gmail.com
