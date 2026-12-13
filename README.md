@@ -46,4 +46,4 @@
 
 ## Contact
 
-- 📧 **Email**: choiyuri.dev@gmail.com
+📧 [choiyuri.dev@gmail.com](mailto:choiyuri.dev@gmail.com)
