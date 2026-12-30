@@ -21,7 +21,8 @@
 - **[FinBridge](https://github.com/start-finance-ai/finbridge-backend)** — 예비창업자·소상공인 지원사업 데이터·재무 계산 API와 규칙·LLM 분리 기반 폴백 구현.
 - **CertiMakers** — KC 인증 준비 AI 서비스 기획·6인 팀 리딩 및 RAG 근거 검색·안전성 평가 **(팀장·PM)**.
 - **엄빠픽** — 효도 관광 패키지·접근성 데이터 수집·정규화 구조 설계, 가족 맞춤형 여행 일정 추천 및 대안 비교 앱 구현 **(팀장·개발 총괄)**.
-- **지관도참** — 제주 용천수 시민 관찰 데이터 수집·정제·집계 구조 설계, CLIP 기반 AI 사진 분류 및 온톨로지 관계 기반 연구 DB 실험·웹앱 구현 **(제주 환경 해커톤 최우수상)**.
+- **[지관도참](https://github.com/yurimakes/jigwandocham)** — 제주 용천수 시민 관찰 데이터 수집·정제·집계 구조 설계, CLIP 기반 AI 사진 분류 및 온톨로지 관계 기반 연구 DB 실험·웹앱 구현 **(제주 환경 해커톤 최우수상)**.
+- 
 - **[MAPS (AI-powered Data Migration Platform)](https://github.com/yurimakes/Microsoft-DataSchool-3rd-Project/tree/develop)** — Azure OpenAI·AI Search 기반 데이터 표준화, 타겟 스키마 설계 및 AI 매핑 추천, LLM·GraphRAG 기반 추천 성능 비교 실험, Fabric 매핑 엔진 연계 및 데이터 이관 검증 **(Microsoft Data School 최종 프로젝트 우수상)**.
 - **GardenState** — CAD·GLB 공간 데이터 파싱·규칙 기반 객체 분류·좌표 정합 및 2D·3D 변환 파이프라인 구현, CAD 벡터 기반 컴퓨터 비전·딥러닝 객체 분류 PoC 검증, 현장 작업자의 암묵지를 AI 학습 데이터로 자산화하는 구조 설계, 모바일 AR 서비스 연계.
 
